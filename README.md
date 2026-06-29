@@ -45,3 +45,7 @@ npm start
 - `headless`：是否使用无界面后台模式，默认 `true`；需要登录/调试可运行 `npm start -- --headed`。
 - `focusPages`：处理任务时是否强制把页面切到前台，默认 `false`。
 - `maxVideoMinutes`：单个视频最长等待时间。
+
+## License
+
+MIT
