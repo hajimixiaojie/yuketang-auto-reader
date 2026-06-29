@@ -1,0 +1,13 @@
+{
+  "name": "course-task-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Supervised course task helper for Yuketang transcript tasks.",
+  "scripts": {
+    "start": "node course-helper.js",
+    "install-browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
